@@ -4,8 +4,10 @@ const Product = require("./product");
 const baseOpts = {
   logLevel: "INFO",
   providerBaseUrl: "http://localhost:8080",
+  pactBroker: "http://localhost:9292",
   pactBrokerUsername: process.env.PACT_BROKER_USERNAME,
   pactBrokerPassword: process.env.PACT_BROKER_PASSWORD,
+  providerName: "pactflow-example-provider",
   providerVersion: process.env.GIT_COMMIT,
   providerVersionBranch: process.env.GIT_BRANCH, // the recommended way of publishing verification results with the branch property
   verbose: process.env.VERBOSE === "true",
